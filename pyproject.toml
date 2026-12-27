@@ -1,0 +1,24 @@
+[project]
+name = "ai-agents-assemble"
+version = "0.1.0"
+description = "Companion code for the AI Agents Assemble blog series"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+live = ["anthropic>=0.40"]
+dev = ["pytest>=8"]
+part2 = [
+    "langchain>=1.7,<2",
+    "langgraph>=1.3,<2",
+    "langchain-google-genai>=4.6,<5",
+    "google-adk>=2.17,<3",
+    "ddgs>=9,<10",
+]
+
+[tool.setuptools]
+packages = ["part1_what_is_an_agent", "part2_first_agent"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
