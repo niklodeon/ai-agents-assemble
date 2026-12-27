@@ -12,9 +12,11 @@ pip install -e ".[dev]" && pytest
 |------|--------|--------|
 | 1. What is an agent? | `part1_what_is_an_agent/` | draft |
 | 2. Build your first agent | `part2_first_agent/` | draft |
-| 3. Tools | | planned |
-| 4. Multi-agent | | planned |
-| 5. Production | | planned |
+| 3. Tools and approval (Google ADK from here on) | | planned |
+| 4. Memory | | planned |
+| 5. Planning and reflection | | planned |
+| 6. Evals and tracing | | planned |
+| 7. Multi-agent | | planned |
 
 ## Part 2: one trip planner, three frameworks
 
